@@ -1,82 +1,30 @@
-<div align="center">
+### Kaizhong Wang (`Rapeter`)
 
-# Hi, I'm Kaizhong 👋
+**AI Application & Agent Engineer** · MIT @ University of Melbourne · Former AI Engineer Intern @ Rio Tinto  
+Building tool-using AI agents, MCP integrations, and verifiable evaluation harnesses backed by production engineering.  
+聚焦 AI Agent 应用工程、MCP 工具接入与确定性评测体系，注重清晰的系统边界与可验证交付。
 
-### AI Application & Agent Engineer
+[Homepage & Notes](https://rapeter.github.io/my_homepage/) · [Interactive Agent Demo](https://rapeter.github.io/my_homepage/lab/agent/) · [LinkedIn](https://www.linkedin.com/in/kaizhong-wang-9410b0288) · [Email](mailto:kaizhongw@student.unimelb.edu.au)
 
-Building reliable agentic workflows and LLM-powered products, grounded in backend engineering.
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaizhong-wang-9410b0288)
-[![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kaizhongw@student.unimelb.edu.au)
+#### Selected Projects · 代表项目
 
-</div>
+- [**Market-Intelligence-Agent**](https://github.com/Rapeter/Market-Intelligence-Agent) *(TypeScript · Electron · Bun · Vite)* — Desktop business-research workbench built on Folio (co-developed with helsome): 6 research tasks, 3 retrieval strategies, source/conflict tracking, and a 24-case deterministic fixture eval & Electron E2E harness. *(企业竞品与行业研究桌面工作台，含证据冲突追踪与确定性评测集)*
+- [**TinyCode**](https://github.com/Rapeter/TinyCode) *(TypeScript · MCP SDK · Zod · Vitest)* — Minimal coding-agent runtime with pure core/runtime boundaries, workspace path guard, permission gate, stdio MCP client, lazy skills, JSONL session persistence, and offline mock harness across 17 Vitest suites. *(极简编程 Agent 运行时，含权限闸门、MCP 接入与离线 Mock 闭环)*
+- [**my_homepage**](https://github.com/Rapeter/my_homepage) ([Live](https://rapeter.github.io/my_homepage/) · [Agent Demo](https://rapeter.github.io/my_homepage/lab/agent/)) *(Vanilla JS · Node.js · GitHub Actions)* — Zero-dependency static site generator with local full-text search index and an interactive browser replay of agent tool-calling (normal, timeout-retry, step-limit). *(零依赖个人站点与浏览器端 Agent 工具调用交互演示)*
 
-## About Me
+#### Merged Open Source Contributions · 已合入开源贡献
 
-I focus on turning LLM capabilities into dependable software: agentic workflows, tool-enabled reasoning, retrieval-augmented applications, and the backend services that support them.
+<!-- OSS_PRS:START -->
+- [**alibaba/open-code-review#1531**](https://github.com/alibaba/open-code-review/pull/1531) *(Go · +228/-66 · 2026-11-05)* — `fix(llm): preserve explicit false stream override`
+- [**langbot-app/LangBot#2559**](https://github.com/langbot-app/LangBot/pull/2559) *(TypeScript · +9/-0 · 2026-09-23)* — `fix(web): add storage analysis menu icon`
+- [**1Panel-dev/MaxKB#7097**](https://github.com/1Panel-dev/MaxKB/pull/7097) *(Python · +34/-1 · 2026-09-20)* — `fix(xinference): support string reranker documents`
+- [**helsome/folio#48**](https://github.com/helsome/folio/pull/48) *(TypeScript · +194/-35 · 2026-09-11)* — `fix(ui): harden persisted tool activity rendering`
+<!-- OSS_PRS:END -->
 
-- 🧠 Interested in practical AI agents that can plan, use tools, retain context, and complete multi-step tasks.
-- ⚙️ Building LLM applications with an emphasis on clear system boundaries and reliable backend foundations.
-- 🌱 Exploring RAG, tool calling, and multi-agent systems.
+#### Core Stack · 技术栈 *(verified in pinned repos & merged PRs)*
 
-## AI & Agent Systems
-
-<p>
-  <img src="https://img.shields.io/badge/AI_Agents-111827?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/LLM_Applications-111827?style=for-the-badge&logo=openai&logoColor=white" alt="LLM Applications" />
-  <img src="https://img.shields.io/badge/RAG-111827?style=for-the-badge&logo=databricks&logoColor=white" alt="Retrieval-Augmented Generation" />
-  <img src="https://img.shields.io/badge/Tool_Calling-111827?style=for-the-badge&logo=semanticweb&logoColor=white" alt="Tool Calling" />
-  <img src="https://img.shields.io/badge/Multi--Agent_Systems-111827?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Multi-Agent Systems" />
-</p>
-
-## Backend & Engineering
-
-<p>
-  <img src="https://cdn.simpleicons.org/python/3776AB" height="40" alt="Python" />
-  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="40" alt="JavaScript" />
-  <img src="https://cdn.simpleicons.org/nodedotjs/339933" height="40" alt="Node.js" />
-  <img src="https://cdn.simpleicons.org/express/000000" height="40" alt="Express" />
-  <img src="https://cdn.simpleicons.org/mongodb/47A248" height="40" alt="MongoDB" />
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="40" alt="Docker" />
-  <img src="https://cdn.simpleicons.org/git/F05032" height="40" alt="Git" />
-</p>
-
-## Featured Project
-
-### [folio — AI Investment Research Workbench](https://github.com/Rapeter/folio)
-
-An open-source, local-first AI investment research workbench for deep research, evidence-backed investment theses, portfolio-risk analysis, watchlists, and a Pi Agent copilot.
-
-> Open-source project; listed here as a hands-on project rather than a claim of original authorship.
-
-## GitHub at a Glance
-
-<div align="center">
-
-### AI Engineer Focus Map
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <b>🤖 AI Systems</b><br />
-      <sub>AI Agents · LLM Applications</sub>
-    </td>
-    <td align="center" width="33%">
-      <b>⚙️ Product Engineering</b><br />
-      <sub>Agentic Workflows · Backend Systems</sub>
-    </td>
-    <td align="center" width="33%">
-      <b>🔎 Applied Research</b><br />
-      <sub>RAG · Tool Calling · Multi-Agent Systems</sub>
-    </td>
-  </tr>
-</table>
-
-</div>
-
-## Let's Connect
-
-I'm open to conversations about AI application and agent engineering roles.
-
-- [LinkedIn](https://www.linkedin.com/in/kaizhong-wang-9410b0288)
-- [Email](mailto:kaizhongw@student.unimelb.edu.au)
+- **Agent & LLM Systems**: Tool calling, MCP (Model Context Protocol), permission gates, reusable skills/workflows, deterministic eval harnesses
+- **Languages & Runtime**: TypeScript, Python, Go, Node.js, Bun, React, Electron, Vite
+- **Testing & Delivery**: Vitest, Electron/Playwright E2E, Node.js built-in test runner, GitHub Actions CI/CD
