@@ -1,4 +1,4 @@
-### Kaizhong Wang (`Rapeter`)
+### Rapeter
 
 **AI Application & Agent Engineer** · MIT @ University of Melbourne · Former AI Engineer Intern @ Rio Tinto  
 Building tool-using AI agents, MCP integrations, and verifiable evaluation harnesses backed by production engineering.  
